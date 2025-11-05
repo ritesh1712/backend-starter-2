@@ -1,0 +1,58 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build and cache
+dist/
+build/
+.cache/
+.tmp/
+coverage/
+
+# Knex migration & seed backups
+migrations_old/
+seeds_old/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Uploads or storage
+uploads/
+storage/
+
+# Local database files (if any)
+*.sqlite
+*.db
+
+# TypeScript build output (if you ever use TS)
+*.tsbuildinfo
+
+# Package locks (optional if using multiple managers)
+# Uncomment if you don’t want to commit them
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
